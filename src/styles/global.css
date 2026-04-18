@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: 'Raleway', sans-serif;
+  background: #f5f5f5;
+  color: white;
+}
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+p {
+  color: #6b7280;
+}

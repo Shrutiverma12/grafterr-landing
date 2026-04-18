@@ -1,0 +1,53 @@
+.section {
+  text-align: center;
+  padding: 10px 20px;
+}
+
+.accent {
+  color: #6b7280; /* slightly lighter like Figma */
+}
+
+/* Main heading */
+.heading {
+  font-size: 48px;
+  font-weight: 600;
+  color: #111;
+  line-height: 10px;
+}
+
+/* Brand highlight */
+.brand {
+  color: #6b7280;
+}
+
+/* Subtitle text */
+.description {
+  font-size: 14px;
+  color: #6b7280;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Divider line */
+.divider {
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #000 40%, #ccc 40%);
+  border-radius: 10px;
+  margin: 20px auto 40px;
+}
+/* Carousel wrapper spacing */
+.carouselWrapper {
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  .heading {
+    font-size: 24px;
+    line-height: 20px;
+  }
+  .description {
+    font-size: 15px;
+  }
+}

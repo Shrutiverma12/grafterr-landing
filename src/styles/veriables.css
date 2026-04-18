@@ -1,0 +1,5 @@
+:root {
+  --primary-gradient: linear-gradient(90deg, #3b82f6, #f97316);
+  --text-color: #111;
+  --radius: 8px;
+}
