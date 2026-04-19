@@ -9,6 +9,7 @@
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
+  touch-action: pan-y;
 }
 
 /* IMPORTANT */
@@ -20,7 +21,7 @@
 
 /* 🔥 THIS LINE FIXES ALIGNMENT */
 .track > * {
-  flex: 0 0 calc((100% - 40px) / 3); /* 3 cards with gap */
+  flex: 0 0 calc((100% - 41px) / 3); /* 3 cards with gap */
 }
 
 .arrow {
